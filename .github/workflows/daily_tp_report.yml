@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "TP-Agent-Bot"
           git config user.email "tp-agent@noreply.github.com"
-          git add tp_report.html archive.json
+          git add tp_report.html archive.json run_stats.json
           git diff --cached --quiet || git commit -m "TP report $(date -u '+%Y-%m-%d %H:%M UTC')"
           git push
  
