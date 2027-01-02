@@ -1,8 +1,8 @@
 {
-  "timestamp": "2027-01-01T13:27:35+00:00",
+  "timestamp": "2027-01-02T11:59:33+00:00",
   "model": "gemini-3.5-flash-lite",
-  "items_total": 10,
-  "items_gemini": 10,
+  "items_total": 5,
+  "items_gemini": 5,
   "items_fallback": 0,
   "items_discarded": 0,
   "signal_ok": true,
